@@ -1,0 +1,6 @@
+{
+  "name": "rattle_bmp_formal",
+  "mounts": {
+    "std": "../.antt-std"
+  }
+}
